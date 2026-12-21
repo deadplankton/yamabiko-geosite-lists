@@ -1,0 +1,41 @@
+name: Update yamabiko geosite lists
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "convert_geosite.py"
+      - ".github/workflows/update-lists.yml"
+  schedule:
+    # Daily at 12:20 UTC. GitHub schedules use UTC.
+    - cron: "20 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Convert selected geosite categories
+        run: |
+          python3 convert_geosite.py \
+            google-deepmind \
+            geolocation-cn \
+            geolocation-!cn \
+            --out-dir lists
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lists
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update yamabiko geosite lists"
+            git push
+          fi
