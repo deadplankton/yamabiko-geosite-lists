@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:soyjakparty
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,soyjak.party
+DOMAIN-SUFFIX,soyjak.st

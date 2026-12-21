@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:shadowsockscom
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,shadowsocks.com
+DOMAIN-SUFFIX,shadowsocks.nl

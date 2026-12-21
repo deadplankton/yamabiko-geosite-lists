@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:lastfm
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,lastfm-img.freetls.fastly.net
+DOMAIN,lastfm.freetls.fastly.net
+DOMAIN,ws.audioscrobbler.com
+DOMAIN-SUFFIX,last.fm

@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:sentry
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io

@@ -1,0 +1,8 @@
+# Converted from v2fly geosite:picsee
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pics.ee
+DOMAIN-SUFFIX,picsee.co
+DOMAIN-SUFFIX,picsee.pro
+DOMAIN-SUFFIX,pise.pw
+DOMAIN-SUFFIX,pros.ee
+DOMAIN-SUFFIX,pse.is

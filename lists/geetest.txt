@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:geetest
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,geetest.datasink.sensorsdata.cn
+DOMAIN-SUFFIX,geetest.com

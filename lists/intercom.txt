@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:intercom
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,intercom.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercomcdn.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:itchio
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,itch.io
+DOMAIN-SUFFIX,itch.zone

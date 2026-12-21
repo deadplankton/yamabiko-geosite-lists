@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:jinshuju
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,jinshuju.net
+DOMAIN-SUFFIX,jinshujucdn.com
+DOMAIN-SUFFIX,jsj.top

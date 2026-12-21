@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:fibank
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,fibank.bg
+DOMAIN-SUFFIX,meawallet.app
+DOMAIN-SUFFIX,myfin.bg

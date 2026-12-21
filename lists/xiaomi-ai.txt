@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:xiaomi-ai
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
+DOMAIN-SUFFIX,xiaoaiassist.com
+DOMAIN-SUFFIX,xiaomimimo.com

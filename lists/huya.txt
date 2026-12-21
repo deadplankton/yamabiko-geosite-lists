@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:huya
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,huya.com
+DOMAIN-SUFFIX,msstatic.com

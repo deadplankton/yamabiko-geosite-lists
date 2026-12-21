@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:op
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,opgg-static.akamaized.net
+DOMAIN-SUFFIX,op.gg

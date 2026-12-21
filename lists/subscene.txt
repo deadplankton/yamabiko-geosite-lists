@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:subscene
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,i.jeded.com
+DOMAIN-SUFFIX,subscene.com

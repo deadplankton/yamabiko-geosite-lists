@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:taylorfrancis
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,tandf.co.uk
+DOMAIN-SUFFIX,tandfonline.com
+DOMAIN-SUFFIX,taylorandfrancis.com
+DOMAIN-SUFFIX,taylorfrancis.com

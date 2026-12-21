@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:esri
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,arcgis.com
+DOMAIN-SUFFIX,arcgisonline.com
+DOMAIN-SUFFIX,esri.com

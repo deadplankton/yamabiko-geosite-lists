@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:nikkan-gendai
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,gendai.net
+DOMAIN-SUFFIX,nikkan-gendai.com

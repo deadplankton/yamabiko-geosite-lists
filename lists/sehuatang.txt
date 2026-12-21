@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:sehuatang
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,sehuatang.net
+DOMAIN-SUFFIX,sehuatang.org

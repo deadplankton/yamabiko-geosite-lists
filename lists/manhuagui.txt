@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:manhuagui
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,manhuagui.com
+DOMAIN-SUFFIX,mhgui.com

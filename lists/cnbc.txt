@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:cnbc
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cnbc.com
+DOMAIN-SUFFIX,cnbccouncils.com
+DOMAIN-SUFFIX,cnbcfm.com

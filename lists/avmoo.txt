@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:avmoo
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,avmoo.click
+DOMAIN-SUFFIX,avmoo.com
+DOMAIN-SUFFIX,tellme.pw

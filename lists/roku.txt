@@ -1,0 +1,8 @@
+# Converted from v2fly geosite:roku
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,fandango.com
+DOMAIN-SUFFIX,mgo-images.com
+DOMAIN-SUFFIX,mgo.com
+DOMAIN-SUFFIX,ravm.tv
+DOMAIN-SUFFIX,roku.com
+DOMAIN-SUFFIX,rokutime.com

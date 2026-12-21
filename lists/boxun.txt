@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:boxun
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,bowenpress.com
+DOMAIN-SUFFIX,boxun.com

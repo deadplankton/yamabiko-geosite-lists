@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:secom
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,managedpki.ne.jp
+DOMAIN-SUFFIX,secom.co.jp
+DOMAIN-SUFFIX,secomtrust.net

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:dangdang
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,dangdang.com
+DOMAIN-SUFFIX,ddimg.cn

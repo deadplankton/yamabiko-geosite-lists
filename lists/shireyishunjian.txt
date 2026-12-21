@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:shireyishunjian
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,shireyishunjian.com
+DOMAIN-SUFFIX,yingpianqu.com

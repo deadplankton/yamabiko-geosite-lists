@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:dmm-porn
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmmrex.com
+DOMAIN-SUFFIX,fanza.jp

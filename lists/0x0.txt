@@ -1,0 +1,3 @@
+# Converted from v2fly geosite:0x0
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,0x0.st

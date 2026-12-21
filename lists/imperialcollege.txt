@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:imperialcollege
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,imperial.insendi.com
+DOMAIN-SUFFIX,ic.ac.uk
+DOMAIN-SUFFIX,imperial.ac.uk
+DOMAIN-SUFFIX,imperialbusiness.school

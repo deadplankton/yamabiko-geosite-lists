@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:remnawave
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,docs.rw
+DOMAIN-SUFFIX,log.rw
+DOMAIN-SUFFIX,remna.dev
+DOMAIN-SUFFIX,remna.st
+DOMAIN-SUFFIX,try.rw

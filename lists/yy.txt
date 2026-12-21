@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:yy
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,duowan.com
+DOMAIN-SUFFIX,dwstatic.com
+DOMAIN-SUFFIX,yy.com
+DOMAIN-SUFFIX,yyeshop.cn
+DOMAIN-SUFFIX,yystatic.com

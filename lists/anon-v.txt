@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:anon-v
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,anon-v.com
+DOMAIN-SUFFIX,anon-v.lol

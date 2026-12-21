@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:coursera
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,coursera-for-business.org
+DOMAIN-SUFFIX,coursera.community
+DOMAIN-SUFFIX,coursera.help
+DOMAIN-SUFFIX,coursera.org

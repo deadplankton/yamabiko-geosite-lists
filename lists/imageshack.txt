@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:imageshack
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,imageshack.com
+DOMAIN-SUFFIX,imageshack.us

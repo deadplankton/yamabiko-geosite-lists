@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:snk
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,snk-corp.co.jp
+DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
+DOMAIN-SUFFIX,snkplaymore.info

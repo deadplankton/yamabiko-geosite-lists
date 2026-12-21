@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:kemono
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,kemono.cr
+DOMAIN-SUFFIX,kemono.party
+DOMAIN-SUFFIX,kemono.su

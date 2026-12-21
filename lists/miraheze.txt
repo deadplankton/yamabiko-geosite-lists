@@ -1,0 +1,3 @@
+# Converted from v2fly geosite:miraheze
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,miraheze.org

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:books
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,book.com.tw
+DOMAIN-SUFFIX,books.com.tw

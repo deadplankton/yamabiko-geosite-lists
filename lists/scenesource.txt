@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:scenesource
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,predb.me
+DOMAIN-SUFFIX,scenesource.me
+DOMAIN-SUFFIX,scnsrc.me

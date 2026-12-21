@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:lantern
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,getlantern.org
+DOMAIN-SUFFIX,lantern.io

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:stage1st
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,saraba1st.com
+DOMAIN-SUFFIX,stage1st.com

@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:playboy
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,playboy.com
+DOMAIN-SUFFIX,playboy.com.uk
+DOMAIN-SUFFIX,playboyplus.com

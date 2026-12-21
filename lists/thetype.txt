@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:thetype
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,thetype.cloud
+DOMAIN-SUFFIX,thetype.com
+DOMAIN-SUFFIX,typeisbeautiful.com

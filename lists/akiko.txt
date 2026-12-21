@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:akiko
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,akikocorp.cn
+DOMAIN-SUFFIX,emoriko.com
+DOMAIN-SUFFIX,sukasuka.cn

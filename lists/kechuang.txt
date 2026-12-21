@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:kechuang
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,kechuang.org
+DOMAIN-SUFFIX,kexinshe.com

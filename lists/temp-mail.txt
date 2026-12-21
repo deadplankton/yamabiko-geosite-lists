@@ -1,0 +1,3 @@
+# Converted from v2fly geosite:temp-mail
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,temp-mail.org

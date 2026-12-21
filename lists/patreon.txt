@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:patreon
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,live-patreon-marketing.pantheonsite.io
+DOMAIN-SUFFIX,patreon.com
+DOMAIN-SUFFIX,patreoncommunity.com
+DOMAIN-SUFFIX,patreonusercontent.com

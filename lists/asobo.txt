@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:asobo
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,flightsimulator.azureedge.net
+DOMAIN-SUFFIX,asobostudio.com
+DOMAIN-SUFFIX,flightsimulator.com

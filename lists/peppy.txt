@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:peppy
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,sentry.ppy.sh
+DOMAIN-SUFFIX,ppy.sh

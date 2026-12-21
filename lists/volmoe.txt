@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:volmoe
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,mox.moe
+DOMAIN-SUFFIX,vol.moe

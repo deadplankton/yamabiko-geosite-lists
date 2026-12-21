@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:segmentfault
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,segmentfault.com
+DOMAIN-SUFFIX,sifou.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:renren
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,renren-inc.com
+DOMAIN-SUFFIX,renren.com

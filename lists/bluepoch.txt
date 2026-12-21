@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:bluepoch
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,bluepoch.com
+DOMAIN-SUFFIX,sl916.com

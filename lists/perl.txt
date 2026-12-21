@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:perl
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cpan.org
+DOMAIN-SUFFIX,metacpan.org
+DOMAIN-SUFFIX,modperl.pl
+DOMAIN-SUFFIX,perl.apache.org
+DOMAIN-SUFFIX,perl.org

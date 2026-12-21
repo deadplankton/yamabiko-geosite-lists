@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:zeplin
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,zeplin.dev
+DOMAIN-SUFFIX,zeplin.io

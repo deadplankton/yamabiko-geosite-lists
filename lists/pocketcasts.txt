@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:pocketcasts
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pca.st
+DOMAIN-SUFFIX,pocketcasts.com

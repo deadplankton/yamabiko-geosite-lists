@@ -1,0 +1,9 @@
+# Converted from v2fly geosite:asahi
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,asahishimbun.sc.omtrdc.net
+DOMAIN-SUFFIX,aiasahi.jp
+DOMAIN-SUFFIX,asagaku.com
+DOMAIN-SUFFIX,asahi.com
+DOMAIN-SUFFIX,asahicom.jp
+DOMAIN-SUFFIX,asakonet.co.jp
+DOMAIN-SUFFIX,nikkansports.com

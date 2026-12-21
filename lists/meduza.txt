@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:meduza
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,meduza-flutter.firebaseapp.com
+DOMAIN-SUFFIX,meduza.io

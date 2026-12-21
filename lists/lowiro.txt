@@ -1,0 +1,3 @@
+# Converted from v2fly geosite:lowiro
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,lowiro.com

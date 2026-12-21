@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:nudevista
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,nudevista.com
+DOMAIN-SUFFIX,nudevista.es
+DOMAIN-SUFFIX,nudevista.net
+DOMAIN-SUFFIX,nudevista.vip

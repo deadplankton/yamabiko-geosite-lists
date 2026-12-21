@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:servicepipe
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,servicepipe.ru
+DOMAIN-SUFFIX,servicepipe.tech

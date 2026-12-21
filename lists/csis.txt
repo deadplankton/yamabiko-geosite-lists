@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:csis
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,csis-prod.s3.amazonaws.com
+DOMAIN-SUFFIX,csis.org

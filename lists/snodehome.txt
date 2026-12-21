@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:snodehome
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,snodehome.cn
+DOMAIN-SUFFIX,snodehome.com
+DOMAIN-SUFFIX,szbdyd.com

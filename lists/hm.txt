@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:hm
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,hm.com
+DOMAIN-SUFFIX,hm.com.cn

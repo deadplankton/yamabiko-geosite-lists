@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:citizenlab
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,citizenlab.ca
+DOMAIN-SUFFIX,citizenlab.org

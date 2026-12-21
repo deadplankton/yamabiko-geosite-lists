@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:boylove
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,boylove.cc
+DOMAIN-SUFFIX,boylove.live
+DOMAIN-SUFFIX,boylove1.cc
+DOMAIN-SUFFIX,boyloves.cc
+DOMAIN-SUFFIX,fuhouse.club

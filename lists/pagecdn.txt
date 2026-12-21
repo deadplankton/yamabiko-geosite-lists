@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:pagecdn
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pagecdn.com
+DOMAIN-SUFFIX,pagecdn.io

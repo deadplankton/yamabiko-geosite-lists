@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:tokyo-toshokan
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,tokyo-tosho.net
+DOMAIN-SUFFIX,tokyotosho.info
+DOMAIN-SUFFIX,tokyotosho.se

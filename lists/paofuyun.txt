@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:paofuyun
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,paofu.cloud
+DOMAIN-SUFFIX,paofuyun.me

@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:bahamut
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net
+DOMAIN-SUFFIX,bahamut.akamaized.net
+DOMAIN-SUFFIX,bahamut.com.tw
+DOMAIN-SUFFIX,gamer.com.tw

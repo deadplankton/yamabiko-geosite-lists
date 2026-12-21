@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:dandanzan
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,dandanzan.cc
+DOMAIN-SUFFIX,nunuyy.cc

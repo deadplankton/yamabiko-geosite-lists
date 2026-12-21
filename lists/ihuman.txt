@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:ihuman
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,hongen.com
+DOMAIN-SUFFIX,ihuman.com

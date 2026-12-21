@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:polyu
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cpce-polyu.edu.hk
+DOMAIN-SUFFIX,hkcc-polyu.edu.hk
+DOMAIN-SUFFIX,polyu.edu.hk
+DOMAIN-SUFFIX,polyu.hk
+DOMAIN-SUFFIX,speed-polyu.edu.hk

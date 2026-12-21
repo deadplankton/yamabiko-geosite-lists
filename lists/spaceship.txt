@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:spaceship
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,spacemail.com
+DOMAIN-SUFFIX,spaceship.com

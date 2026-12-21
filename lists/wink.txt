@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:wink
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,more.tv
+DOMAIN-SUFFIX,restream-media.net
+DOMAIN-SUFFIX,restream.ru
+DOMAIN-SUFFIX,wink.am
+DOMAIN-SUFFIX,wink.ru

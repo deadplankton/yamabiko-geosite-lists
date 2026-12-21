@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:livejournal
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,livejournal.com
+DOMAIN-SUFFIX,livejournal.net

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:928plus
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,928.plus
+DOMAIN-SUFFIX,zind.cloud

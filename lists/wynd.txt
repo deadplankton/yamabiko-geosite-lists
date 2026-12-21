@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:wynd
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,wynd.network
+DOMAIN-SUFFIX,wyndlabs.ai

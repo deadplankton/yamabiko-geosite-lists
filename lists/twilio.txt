@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:twilio
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,twilio.com
+DOMAIN-SUFFIX,twilio.jp
+DOMAIN-SUFFIX,tytch.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:accuweather
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,accuweather.com
+DOMAIN-SUFFIX,awxcdn.com

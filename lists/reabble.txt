@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:reabble
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,reabble.cn
+DOMAIN-SUFFIX,reabble.com

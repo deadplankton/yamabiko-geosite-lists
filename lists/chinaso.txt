@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:chinaso
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,chinaso.com
+DOMAIN-SUFFIX,pg0.cn

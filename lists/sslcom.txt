@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:sslcom
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ssl.com
+DOMAIN-SUFFIX,sslcom.cn

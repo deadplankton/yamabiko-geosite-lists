@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:kuaikan
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,kkmh.com
+DOMAIN-SUFFIX,kuaikanmanhua.com
+DOMAIN-SUFFIX,v3mh.com

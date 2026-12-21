@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:startpage
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ixquick.com
+DOMAIN-SUFFIX,startpage.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:qcc
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,qcc.com
+DOMAIN-SUFFIX,qichacha.com

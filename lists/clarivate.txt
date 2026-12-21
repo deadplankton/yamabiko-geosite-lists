@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:clarivate
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,clarivate.com
+DOMAIN-SUFFIX,isiknowledge.com
+DOMAIN-SUFFIX,newisiknowledge.com
+DOMAIN-SUFFIX,webofknowledge.com
+DOMAIN-SUFFIX,webofscience.com

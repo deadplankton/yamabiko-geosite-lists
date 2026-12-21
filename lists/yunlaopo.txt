@@ -1,0 +1,8 @@
+# Converted from v2fly geosite:yunlaopo
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,doure.net
+DOMAIN-SUFFIX,kuaipa.net
+DOMAIN-SUFFIX,miaopa.net
+DOMAIN-SUFFIX,yunlaopo.cc
+DOMAIN-SUFFIX,yunlaopo.com
+DOMAIN-SUFFIX,yunlaopo.net

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:digitalplayground
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,digitalplayground.com
+DOMAIN-SUFFIX,digitalplaygroundnetwork.com

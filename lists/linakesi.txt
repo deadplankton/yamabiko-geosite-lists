@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:linakesi
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,heiyu.space
+DOMAIN-SUFFIX,lazycat.cloud
+DOMAIN-SUFFIX,linakesi.cn
+DOMAIN-SUFFIX,linakesi.com

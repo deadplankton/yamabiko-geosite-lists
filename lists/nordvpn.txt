@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:nordvpn
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,nordcdn.com
+DOMAIN-SUFFIX,nordvpn.com

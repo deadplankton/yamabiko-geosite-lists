@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:webflow
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,webflow-ext.com
+DOMAIN-SUFFIX,webflow.com
+DOMAIN-SUFFIX,webflow.io
+DOMAIN-SUFFIX,website-files.com

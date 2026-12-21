@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:qt
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,qt-project.org
+DOMAIN-SUFFIX,qt.io

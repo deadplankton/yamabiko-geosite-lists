@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:fontshop
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,fontshop-prod-responsive-images.s3.amazonaws.com
+DOMAIN-SUFFIX,fontbook.com
+DOMAIN-SUFFIX,fontshop.com
+DOMAIN-SUFFIX,fstopimages.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:ggsel
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ggsel.com
+DOMAIN-SUFFIX,ggsel.net

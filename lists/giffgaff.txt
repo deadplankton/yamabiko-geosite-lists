@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:giffgaff
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,giffgaff.com
+DOMAIN-SUFFIX,giffgaff.design

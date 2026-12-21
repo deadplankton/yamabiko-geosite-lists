@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:mvideo
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,mvideo.edna.io
+DOMAIN-SUFFIX,acmvid.com
+DOMAIN-SUFFIX,mvideo.ru

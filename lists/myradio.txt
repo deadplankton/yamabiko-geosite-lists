@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:myradio
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,myradio.com.hk
+DOMAIN-SUFFIX,myradio.hk

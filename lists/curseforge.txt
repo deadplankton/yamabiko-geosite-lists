@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:curseforge
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,curseforge.com
+DOMAIN-SUFFIX,forgecdn.net

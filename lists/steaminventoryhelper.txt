@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:steaminventoryhelper
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,sih-db.com
+DOMAIN-SUFFIX,sih.app
+DOMAIN-SUFFIX,steaminventoryhelper.com

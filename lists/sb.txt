@@ -1,0 +1,10 @@
+# Converted from v2fly geosite:sb
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,dns.sb
+DOMAIN-SUFFIX,ip.gs
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,loli.net
+DOMAIN-SUFFIX,sb.sb
+DOMAIN-SUFFIX,sm.ms
+DOMAIN-SUFFIX,u.nu
+DOMAIN-SUFFIX,www.sb

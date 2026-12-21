@@ -1,0 +1,9 @@
+# Converted from v2fly geosite:haier
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,ehaier.com
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,haiercash.com
+DOMAIN-SUFFIX,haiersmarthomes.com
+DOMAIN-SUFFIX,leader.com.cn

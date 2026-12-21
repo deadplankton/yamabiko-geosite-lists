@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:jutongbao
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,guanggaotongapp.cn
+DOMAIN-SUFFIX,jutongbao.online
+DOMAIN-SUFFIX,jutongbao.top

@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:tongfang
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,mechrevo.com
+DOMAIN-SUFFIX,thtf.com.cn
+DOMAIN-SUFFIX,tongfangpc.com

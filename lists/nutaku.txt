@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:nutaku
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,nutaku.com
+DOMAIN-SUFFIX,nutaku.net

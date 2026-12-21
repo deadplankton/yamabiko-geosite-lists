@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:oskelly
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,oskelly.co
+DOMAIN-SUFFIX,oskelly.ru

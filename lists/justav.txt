@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:justav
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,hkporn.net
+DOMAIN-SUFFIX,justav.net
+DOMAIN-SUFFIX,twporn.net

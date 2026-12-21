@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:wolai
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,wol.tv
+DOMAIN-SUFFIX,wolai.com
+DOMAIN-SUFFIX,wostatic.cn

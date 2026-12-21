@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:kubernetes
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,k8s.io
+DOMAIN-SUFFIX,kubernetes.io

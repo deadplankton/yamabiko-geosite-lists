@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:squirrelvpn
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,squirrelgroup.net
+DOMAIN-SUFFIX,squirrelvpn.com

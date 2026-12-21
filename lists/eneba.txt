@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:eneba
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,eneba.com
+DOMAIN-SUFFIX,eneba.games

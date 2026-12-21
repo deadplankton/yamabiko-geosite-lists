@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:translatewiki
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,translatewiki.net
+DOMAIN-SUFFIX,translatewiki.org

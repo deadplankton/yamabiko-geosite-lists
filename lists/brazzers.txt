@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:brazzers
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,brazzer.com
+DOMAIN-SUFFIX,brazzers.com
+DOMAIN-SUFFIX,brazzers.xxx
+DOMAIN-SUFFIX,brazzersnetwork.com
+DOMAIN-SUFFIX,mofos.com

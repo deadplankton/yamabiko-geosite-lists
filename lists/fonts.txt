@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:fonts
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,fonts.com
+DOMAIN-SUFFIX,fonts.net

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:ceno
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ceno.app
+DOMAIN-SUFFIX,censorship.no

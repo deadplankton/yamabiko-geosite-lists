@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:cloudflare-ipfs
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cf-ipfs.com
+DOMAIN-SUFFIX,cloudflare-ipfs.com

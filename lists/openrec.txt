@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:openrec
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,dqd0jw5gvbchn.cloudfront.net
+DOMAIN-SUFFIX,openrec.tv

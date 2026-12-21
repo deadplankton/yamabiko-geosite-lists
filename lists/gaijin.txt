@@ -1,0 +1,15 @@
+# Converted from v2fly geosite:gaijin
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,acesofthunder.net
+DOMAIN-SUFFIX,activematter.game
+DOMAIN-SUFFIX,artstorm.com
+DOMAIN-SUFFIX,crossout.net
+DOMAIN-SUFFIX,crsed.net
+DOMAIN-SUFFIX,cubicodyssey.game
+DOMAIN-SUFFIX,enlisted.net
+DOMAIN-SUFFIX,gaijin.net
+DOMAIN-SUFFIX,gaijinent.com
+DOMAIN-SUFFIX,modernwarships.com
+DOMAIN-SUFFIX,star-conflict.com
+DOMAIN-SUFFIX,warthunder.com
+DOMAIN-SUFFIX,wtmobile.com

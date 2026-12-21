@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:okaapps
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,okaapps.com
+DOMAIN-SUFFIX,zh.okaapps.com

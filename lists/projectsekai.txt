@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:projectsekai
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pjsekai.sega.jp
+DOMAIN-SUFFIX,sekai.colorfulpalette.org

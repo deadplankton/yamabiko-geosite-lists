@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:bluearchive
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,bluearchive-cn.com
+DOMAIN-SUFFIX,bluearchive.jp
+DOMAIN-SUFFIX,bluearchive.nexon.com

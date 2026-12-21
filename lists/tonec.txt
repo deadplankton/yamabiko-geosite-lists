@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:tonec
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,internetdownloadmanager.com
+DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,tonec.com

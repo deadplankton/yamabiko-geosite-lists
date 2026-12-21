@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:android
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,android.googlesource.com
+DOMAIN-SUFFIX,android
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,androidify.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:wikidot
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,wdfiles.com
+DOMAIN-SUFFIX,wikidot.com

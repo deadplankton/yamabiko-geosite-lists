@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:smtiaojiaoshi
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,jhxl.org
+DOMAIN-SUFFIX,xn--sgt856gbjl.cc

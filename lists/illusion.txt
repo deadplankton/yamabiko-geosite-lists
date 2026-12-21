@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:illusion
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,illusion.co.jp
+DOMAIN-SUFFIX,illusion.jp

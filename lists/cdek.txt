@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:cdek
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ad-cdek.ru
+DOMAIN-SUFFIX,cdek.ru
+DOMAIN-SUFFIX,cdek.shopping

@@ -1,0 +1,10 @@
+# Converted from v2fly geosite:zhangtao
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,accuratead.cn
+DOMAIN-SUFFIX,dutils.com
+DOMAIN-SUFFIX,hiaiabc.com
+DOMAIN-SUFFIX,mob.com
+DOMAIN-SUFFIX,mobsdks.com
+DOMAIN-SUFFIX,sharesdk.cn
+DOMAIN-SUFFIX,tec73.com
+DOMAIN-SUFFIX,yksdks.com

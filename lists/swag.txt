@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:swag
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,5w.ag
+DOMAIN-SUFFIX,swag-live.co
+DOMAIN-SUFFIX,swag.live

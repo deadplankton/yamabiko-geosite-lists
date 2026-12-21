@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:truyen-hentai
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,truyen-hentai.com
+DOMAIN-SUFFIX,truyen-hentai.fr
+DOMAIN-SUFFIX,truyen-hentai.ru

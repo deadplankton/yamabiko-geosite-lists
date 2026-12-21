@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:apkmirror
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,apkmirror.disqus.com
+DOMAIN-SUFFIX,apkmirror.com

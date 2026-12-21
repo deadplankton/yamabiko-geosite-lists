@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:coding
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,coding.me
+DOMAIN-SUFFIX,coding.net

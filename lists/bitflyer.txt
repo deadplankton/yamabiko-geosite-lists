@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:bitflyer
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,bitflyer.com
+DOMAIN-SUFFIX,bitflyer.jp

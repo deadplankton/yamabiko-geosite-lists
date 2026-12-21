@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:imgbb
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ibb.co
+DOMAIN-SUFFIX,imgbb.com
+DOMAIN-SUFFIX,simgbb.com

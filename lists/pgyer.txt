@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:pgyer
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,frontjs.com
+DOMAIN-SUFFIX,pgyer.com
+DOMAIN-SUFFIX,tracup.com

@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:aparat
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,aparat.com
+DOMAIN-SUFFIX,aparatkids.com
+DOMAIN-SUFFIX,aparatsport.com

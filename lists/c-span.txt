@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:c-span
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,c-span.org
+DOMAIN-SUFFIX,c-spanvideo.org

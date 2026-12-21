@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:nexo
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,nexo.com
+DOMAIN-SUFFIX,nexo.io

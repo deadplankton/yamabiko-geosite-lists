@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:apipost
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,apipost.cn
+DOMAIN-SUFFIX,apipost.net

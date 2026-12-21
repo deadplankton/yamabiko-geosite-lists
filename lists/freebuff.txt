@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:freebuff
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,codebuff.com
+DOMAIN-SUFFIX,freebuff.com

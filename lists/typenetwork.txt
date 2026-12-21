@@ -1,0 +1,3 @@
+# Converted from v2fly geosite:typenetwork
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,typenetwork.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:threads
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net

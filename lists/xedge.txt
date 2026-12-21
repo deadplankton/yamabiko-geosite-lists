@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:xedge
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ganjiangvpn.com
+DOMAIN-SUFFIX,glxcc.net
+DOMAIN-SUFFIX,xedge.cc
+DOMAIN-SUFFIX,xn0.cc

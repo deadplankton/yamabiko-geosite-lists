@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:category-forums-ir
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,quera.ir
+DOMAIN-SUFFIX,quera.org

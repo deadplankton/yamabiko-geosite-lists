@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:pubmatic
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pubmatic.co.jp
+DOMAIN-SUFFIX,pubmatic.com

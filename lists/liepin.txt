@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:liepin
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,liepin.com
+DOMAIN-SUFFIX,lietou-static.com
+DOMAIN-SUFFIX,lietou.com

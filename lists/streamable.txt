@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:streamable
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,embed-cdn.com
+DOMAIN-SUFFIX,streamable.com

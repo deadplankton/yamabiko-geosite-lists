@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:humblebundle
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,hb.imgix.net
+DOMAIN-SUFFIX,humblebundle.com

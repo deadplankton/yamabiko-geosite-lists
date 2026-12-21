@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:konachan
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,konachan.com
+DOMAIN-SUFFIX,konachan.net

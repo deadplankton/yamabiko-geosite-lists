@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:acer
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,acer-group.com
+DOMAIN-SUFFIX,acer.com
+DOMAIN-SUFFIX,acer.com.cn

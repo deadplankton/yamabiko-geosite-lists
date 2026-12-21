@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:pornpros
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pornpros.com
+DOMAIN-SUFFIX,pornprosnetwork.com

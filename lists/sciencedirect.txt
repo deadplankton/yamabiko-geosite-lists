@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:sciencedirect
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,sciencedirect.com
+DOMAIN-SUFFIX,sciencedirectassets.com

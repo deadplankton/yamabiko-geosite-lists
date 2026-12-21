@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:postimages
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,postimages.org
+DOMAIN-SUFFIX,postimg.cc

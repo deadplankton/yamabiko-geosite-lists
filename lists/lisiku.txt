@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:lisiku
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,lisiku.com
+DOMAIN-SUFFIX,lisiku1.com

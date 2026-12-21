@@ -1,0 +1,12 @@
+# Converted from v2fly geosite:mainichi
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,machigoto.jp
+DOMAIN-SUFFIX,mainichi-athletepartners.jp
+DOMAIN-SUFFIX,mainichi.jp
+DOMAIN-SUFFIX,mainichibooks.com
+DOMAIN-SUFFIX,meijinsen.jp
+DOMAIN-SUFFIX,mirailab.tech
+DOMAIN-SUFFIX,mottainai.info
+DOMAIN-SUFFIX,newsgawakaru.com
+DOMAIN-SUFFIX,sponichi.co.jp
+DOMAIN-SUFFIX,weekly-economist.com

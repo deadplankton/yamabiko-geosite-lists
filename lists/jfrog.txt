@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:jfrog
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,d29vzk4ow07wi7.cloudfront.net
+DOMAIN-SUFFIX,bintray.com
+DOMAIN-SUFFIX,jfrog.com
+DOMAIN-SUFFIX,jfrog.org

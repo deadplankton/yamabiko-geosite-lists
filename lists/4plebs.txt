@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:4plebs
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,4pcdn.org
+DOMAIN-SUFFIX,4plebs.org

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:proquest
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,proquest.com
+DOMAIN-SUFFIX,serialssolutions.com

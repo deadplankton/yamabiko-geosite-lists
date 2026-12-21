@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:shanbay
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,baydn.com
+DOMAIN-SUFFIX,shanbay.com

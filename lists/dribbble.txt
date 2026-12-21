@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:dribbble
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,drbl.in
+DOMAIN-SUFFIX,dribbble.com

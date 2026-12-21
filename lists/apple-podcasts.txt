@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:apple-podcasts
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,podcasts.apple.com
+DOMAIN-SUFFIX,applepodcasts.com
+DOMAIN-SUFFIX,podcasts.apple.com

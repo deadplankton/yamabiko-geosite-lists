@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:projectpoi
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,poi.icu
+DOMAIN-SUFFIX,poi6.net
+DOMAIN-SUFFIX,poihub.com
+DOMAIN-SUFFIX,project-poi.com

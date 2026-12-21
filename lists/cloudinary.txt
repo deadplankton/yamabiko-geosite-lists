@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:cloudinary
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cloudinary.com
+DOMAIN-SUFFIX,cloudinary.net

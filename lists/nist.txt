@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:nist
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,nist.gov
+DOMAIN-SUFFIX,time.gov

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:polocloud
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,polocloud.net
+DOMAIN-SUFFIX,polocloud.xyz

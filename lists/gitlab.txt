@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:gitlab
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net

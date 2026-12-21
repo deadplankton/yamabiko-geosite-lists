@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:ssrcloud
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,airport-gov-cn.com
+DOMAIN-SUFFIX,cnix-gov-cn.com
+DOMAIN-SUFFIX,xn--d4ty0ojsqzfd.com

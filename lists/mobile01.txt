@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:mobile01
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,5i01.com
+DOMAIN-SUFFIX,mobile01.com

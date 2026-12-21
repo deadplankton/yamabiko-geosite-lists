@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:hku
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,hku.edu.hk
+DOMAIN-SUFFIX,hku.hk
+DOMAIN-SUFFIX,xn--pssu7cv61af44b.hk
+DOMAIN-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g

@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:5ch
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,2ch.net
+DOMAIN-SUFFIX,5ch.io
+DOMAIN-SUFFIX,5ch.net

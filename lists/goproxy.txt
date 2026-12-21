@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:goproxy
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,goproxy.cn
+DOMAIN-SUFFIX,goproxy.io

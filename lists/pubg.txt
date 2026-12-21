@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:pubg
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,pubg1.battleye.com
+DOMAIN-SUFFIX,kraftonde.com
+DOMAIN-SUFFIX,playbattlegrounds.com
+DOMAIN-SUFFIX,pubg.com

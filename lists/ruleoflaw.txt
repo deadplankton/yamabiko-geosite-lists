@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:ruleoflaw
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,rolfoundation.org
+DOMAIN-SUFFIX,rolsociety.org

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:wallhaven
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,wallhaven.cc
+DOMAIN-SUFFIX,whvn.cc

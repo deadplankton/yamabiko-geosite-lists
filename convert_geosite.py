@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert selected v2fly geosite categories to yamabiko list files.
+"""Convert v2fly geosite categories to yamabiko list files.
 
 The input is v2fly's generated dlc.dat_plain.yml, in which include: and
 &affiliation relationships have already been resolved.  The output uses
@@ -7,6 +7,7 @@ Clash-style DOMAIN-SUFFIX / DOMAIN / DOMAIN-KEYWORD lines understood by
 yamabiko's list parser.
 
 Examples:
+  python convert_geosite.py --all --out-dir lists
   python convert_geosite.py google-deepmind geolocation-cn
   python convert_geosite.py google@ads google@-ads --out-dir lists
 """
@@ -113,7 +114,12 @@ def safe_filename(spec: str) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("categories", nargs="+", help="e.g. google-deepmind google@ads")
+    parser.add_argument("categories", nargs="*", help="e.g. google-deepmind google@ads")
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="convert every category and remove stale .txt files from --out-dir",
+    )
     parser.add_argument("--source", default=DEFAULT_SOURCE, help="dlc.dat_plain.yml URL or local path")
     parser.add_argument("--out-dir", default="lists", help="output directory")
     args = parser.parse_args()
@@ -127,12 +133,25 @@ def main() -> int:
     else:
         text = Path(args.source).read_text(encoding="utf-8")
 
+    if args.all and args.categories:
+        parser.error("--all cannot be combined with category names")
+    if not args.all and not args.categories:
+        parser.error("give at least one category, or use --all")
+
     all_categories = parse_categories(text)
+    if not all_categories:
+        print("ERROR: no categories found in source", file=sys.stderr)
+        return 1
+    specs = sorted(all_categories) if args.all else args.categories
+
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
     failed = False
-    for spec in args.categories:
+    written: set[str] = set()
+    total_rules = 0
+    total_dropped = 0
+    for spec in specs:
         category, required, excluded = split_category_spec(spec)
         if category not in all_categories:
             print(f"ERROR: category not found: {category}", file=sys.stderr)
@@ -158,9 +177,29 @@ def main() -> int:
             "# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.",
         ]
         output.write_text("\n".join(header + converted) + "\n", encoding="utf-8")
-        print(f"{spec}: {len(converted)} rules -> {output} (regexp omitted: {dropped})")
+        written.add(output.name)
+        total_rules += len(converted)
+        total_dropped += dropped
+        if not args.all:
+            print(f"{spec}: {len(converted)} rules -> {output} (regexp omitted: {dropped})")
 
-    return 1 if failed else 0
+    if failed:
+        return 1
+
+    removed = 0
+    if args.all:
+        # A full regeneration owns the output directory: categories deleted
+        # upstream must not linger as stale lists.
+        for stale in out_dir.glob("*.txt"):
+            if stale.name not in written:
+                stale.unlink()
+                removed += 1
+        print(
+            f"all: {len(written)} categories, {total_rules} rules -> {out_dir} "
+            f"(regexp omitted: {total_dropped}, stale files removed: {removed})"
+        )
+
+    return 0
 
 
 if __name__ == "__main__":

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:goodreads
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,goodreads.com
+DOMAIN-SUFFIX,gr-assets.com

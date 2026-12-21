@@ -1,0 +1,7 @@
+# Converted from v2fly geosite:dingdatech
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,diiing.cn
+DOMAIN-SUFFIX,dingdachuxing.com
+DOMAIN-SUFFIX,dingdatech.com
+DOMAIN-SUFFIX,jintdev.com
+DOMAIN-SUFFIX,xiangbababus.com

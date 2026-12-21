@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:cuinc
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cuinc.oen.tw
+DOMAIN-SUFFIX,cuinc.tw

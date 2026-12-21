@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:tube8
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,tube8.com
+DOMAIN-SUFFIX,tube8.fr

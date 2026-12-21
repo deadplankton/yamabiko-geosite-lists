@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:lighter
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,lighter.exchange
+DOMAIN-SUFFIX,lighter.xyz
+DOMAIN-SUFFIX,zklighter.elliot.ai

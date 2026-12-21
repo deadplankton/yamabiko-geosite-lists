@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:musixmatch
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,musixmatch.com
+DOMAIN-SUFFIX,mxmcdn.net

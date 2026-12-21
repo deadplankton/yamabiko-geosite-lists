@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:cnbeta
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cnbeta.com
+DOMAIN-SUFFIX,cnbeta.com.tw
+DOMAIN-SUFFIX,cnbetacdn.com

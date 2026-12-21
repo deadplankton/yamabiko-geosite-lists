@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:javbus
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,javbus.com
+DOMAIN-SUFFIX,javbus22.com
+DOMAIN-SUFFIX,javcdn.cc

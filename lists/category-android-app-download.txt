@@ -1,0 +1,13 @@
+# Converted from v2fly geosite:category-android-app-download
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,apkmirror.disqus.com
+DOMAIN-SUFFIX,apkcombo.com
+DOMAIN-SUFFIX,apkmirror.com
+DOMAIN-SUFFIX,apkpure.com
+DOMAIN-SUFFIX,apkpure.net
+DOMAIN-SUFFIX,apkpures.xyz
+DOMAIN-SUFFIX,cdnpure.com
+DOMAIN-SUFFIX,pureapk.com
+DOMAIN-SUFFIX,uptodown.com
+DOMAIN-SUFFIX,utdstc.com
+DOMAIN-SUFFIX,winudf.com

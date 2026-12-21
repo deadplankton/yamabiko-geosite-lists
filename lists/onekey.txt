@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:onekey
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,onekey.zendesk.com
+DOMAIN-SUFFIX,onekey-asset.com
+DOMAIN-SUFFIX,onekey.so
+DOMAIN-SUFFIX,onekeycn.com

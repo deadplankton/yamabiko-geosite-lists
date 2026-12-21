@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:nicegram
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,adsgram.ai
+DOMAIN-SUFFIX,nicegram.app
+DOMAIN-SUFFIX,nicegram.cloud

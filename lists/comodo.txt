@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:comodo
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,comodo.com
+DOMAIN-SUFFIX,comodo.net

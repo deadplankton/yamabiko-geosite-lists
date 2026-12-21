@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:ipip
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,ipip.net
+DOMAIN-SUFFIX,myip.la

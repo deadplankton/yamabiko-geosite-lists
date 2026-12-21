@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:nginx
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,nginx.com
+DOMAIN-SUFFIX,nginx.org

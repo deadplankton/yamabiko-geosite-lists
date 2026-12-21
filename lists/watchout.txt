@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:watchout
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,waa.tw
+DOMAIN-SUFFIX,watchout.tw

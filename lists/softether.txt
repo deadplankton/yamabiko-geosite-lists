@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:softether
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,softether-download.com
+DOMAIN-SUFFIX,softether.org

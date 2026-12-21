@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:cowlevel
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cdncl.net
+DOMAIN-SUFFIX,cowlevel.net

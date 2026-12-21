@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:scaleflex
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,cloudimage.io
+DOMAIN-SUFFIX,cloudimg.io
+DOMAIN-SUFFIX,scaleflex.com

@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:gracg
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,gracg.com
+DOMAIN-SUFFIX,procg.cn

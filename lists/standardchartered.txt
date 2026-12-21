@@ -1,0 +1,6 @@
+# Converted from v2fly geosite:standardchartered
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,standchartbank.sc.omtrdc.net
+DOMAIN,standchartbank.tt.omtrdc.net
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com

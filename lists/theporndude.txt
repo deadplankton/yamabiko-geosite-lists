@@ -1,0 +1,9 @@
+# Converted from v2fly geosite:theporndude
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,porndude2.com
+DOMAIN-SUFFIX,porndudecasting.com
+DOMAIN-SUFFIX,pornsites.com
+DOMAIN-SUFFIX,pornwebmasters.com
+DOMAIN-SUFFIX,theporndude.cc
+DOMAIN-SUFFIX,theporndude.com
+DOMAIN-SUFFIX,theporndude.vip

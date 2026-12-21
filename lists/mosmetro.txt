@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:mosmetro
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,mosmetro.ru
+DOMAIN-SUFFIX,mosmetro.tech

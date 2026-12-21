@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:poe
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

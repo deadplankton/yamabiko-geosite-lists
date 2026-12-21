@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:staticfile
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,staticfile.net
+DOMAIN-SUFFIX,staticfile.org

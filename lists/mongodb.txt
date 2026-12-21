@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:mongodb
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,mongodb.com
+DOMAIN-SUFFIX,mongodb.org

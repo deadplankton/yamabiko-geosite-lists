@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:hkgolden
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,hkgolden.com
+DOMAIN-SUFFIX,hkgolden.media

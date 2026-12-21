@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:pinkcore
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,pinkcore.com
+DOMAIN-SUFFIX,pinkcore.net

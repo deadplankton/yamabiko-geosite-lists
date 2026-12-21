@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:organicmaps
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,omaps.app
+DOMAIN-SUFFIX,organicmaps.app

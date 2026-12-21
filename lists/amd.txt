@@ -1,0 +1,8 @@
+# Converted from v2fly geosite:amd
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN,drivers.amd.com
+DOMAIN-SUFFIX,amd.com
+DOMAIN-SUFFIX,amd.com.cn
+DOMAIN-SUFFIX,amdfanstore.com
+DOMAIN-SUFFIX,amdgaming.com
+DOMAIN-SUFFIX,radeon.com
