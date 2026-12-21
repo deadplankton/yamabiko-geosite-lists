@@ -21,11 +21,7 @@ already been resolved.
 domestic = "cn"
 refresh = "12h"
 
-rules = [
-  "list,https://raw.githubusercontent.com/deadplankton/yamabiko-geosite-lists/main/lists/google-deepmind.txt,proxy",
-  "list,https://raw.githubusercontent.com/deadplankton/yamabiko-geosite-lists/main/lists/geolocation-cn.txt,direct",
-  "list,https://raw.githubusercontent.com/deadplankton/yamabiko-geosite-lists/main/lists/geolocation-_not_cn.txt,proxy",
-]
+rules = ["list,https://raw.githubusercontent.com/deadplankton/yamabiko-geosite-lists/main/lists/google-deepmind.txt,proxy", "list,https://raw.githubusercontent.com/deadplankton/yamabiko-geosite-lists/main/lists/geolocation-cn.txt,direct", "list,https://raw.githubusercontent.com/deadplankton/yamabiko-geosite-lists/main/lists/geolocation-_not_cn.txt,proxy"]
 ```
 
 ## Conversion notes
