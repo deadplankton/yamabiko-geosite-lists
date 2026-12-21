@@ -20,13 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Convert selected geosite categories
+      - name: Convert all geosite categories
         run: |
-          python3 convert_geosite.py \
-            google-deepmind \
-            geolocation-cn \
-            geolocation-!cn \
-            --out-dir lists
+          python3 convert_geosite.py --all --out-dir lists
 
       - name: Commit changes
         run: |
