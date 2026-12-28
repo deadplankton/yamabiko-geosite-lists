@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:v2ex
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,v2ex.co
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
