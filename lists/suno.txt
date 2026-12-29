@@ -1,0 +1,4 @@
+# Converted from v2fly geosite:suno
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com

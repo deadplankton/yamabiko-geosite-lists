@@ -1,0 +1,5 @@
+# Converted from v2fly geosite:yadro
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru
+DOMAIN-SUFFIX,yadrocom.ru
