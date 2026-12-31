@@ -1,0 +1,9 @@
+# Converted from v2fly geosite:nfnews
+# DOMAIN entries are suffix-matched by yamabiko; regexp rules are omitted.
+DOMAIN-SUFFIX,infzm.com
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfnews.com
+DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfzmy.com
+DOMAIN-SUFFIX,oeeee.com
+DOMAIN-SUFFIX,southcn.com
